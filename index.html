@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Hassan — Software Engineer</title>
+  <meta name="description" content="Software Engineer contributing to Node.js core. Engineering Manager at Turing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #1a1a1a;
+      --text-secondary: #555;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --border: #e5e5e5;
+      --tag-bg: #f0f0f0;
+      --tag-text: #333;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --text: #e6edf3;
+        --text-secondary: #8b949e;
+        --accent: #58a6ff;
+        --accent-hover: #79b8ff;
+        --border: #30363d;
+        --tag-bg: #21262d;
+        --tag-text: #c9d1d9;
+      }
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 80px 24px 120px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    a:hover { color: var(--accent-hover); }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .intro {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .tech {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 56px;
+    }
+
+    .links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .links svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    section { margin-bottom: 56px; }
+
+    h2 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .contributions-intro {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+
+    .pr-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .pr-list li {
+      padding-left: 16px;
+      border-left: 2px solid var(--border);
+    }
+
+    .pr-list a {
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .pr-list .desc {
+      display: block;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .browse-link {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+    .browse-link a { font-weight: 500; }
+
+    .project-featured {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .project-featured h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .project-featured p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      font-weight: 500;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      padding: 4px 10px;
+      border-radius: 100px;
+    }
+
+    .project-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .project-list li {
+      font-size: 0.9rem;
+    }
+
+    .project-list a { font-weight: 500; }
+
+    .project-list .desc {
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 48px 20px 80px; }
+      h1 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Ali Hassan</h1>
+    <p class="intro">
+      Software Engineer contributing to the <a href="https://github.com/nodejs/node">Node.js</a> runtime in C++ and JavaScript.
+      Currently an Engineering Manager at Turing, directing 100+ engineers on AI alignment and reinforcement learning for Fortune 500 clients.
+    </p>
+    <p class="tech">TypeScript, Node.js, Python, React, NestJS, PostgreSQL</p>
+
+    <div class="links">
+      <a href="https://github.com/thisalihassan">
+        <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/alihassan27/">
+        <svg viewBox="0 0 16 16"><path d="M13.6 1H2.4C1.63 1 1 1.63 1 2.4v11.2c0 .77.63 1.4 1.4 1.4h11.2c.77 0 1.4-.63 1.4-1.4V2.4c0-.77-.63-1.4-1.4-1.4zM5.3 13H3.15V6.32H5.3V13zM4.22 5.4a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zM13 13h-2.15V9.76c0-.77-.01-1.76-1.07-1.76-1.07 0-1.24.84-1.24 1.7V13H6.39V6.32h2.06v.91h.03c.29-.54.99-1.1 2.04-1.1 2.18 0 2.58 1.43 2.58 3.3V13z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://www.npmjs.com/~thisalihassan">
+        <svg viewBox="0 0 16 16"><path d="M0 0v16h16V0H0zm13 13H8V5h-2v8H3V3h10v10z"/></svg>
+        npm
+      </a>
+    </div>
+
+    <section>
+      <h2>Open Source</h2>
+      <p class="contributions-intro">
+        Active contributor to <a href="https://github.com/nodejs/node">Node.js</a> core across
+        <code>stream</code>, <code>sqlite</code>, <code>test_runner</code>, <code>url</code>,
+        <code>buffer</code>, and <code>benchmark</code> subsystems. Also contributed to the
+        <a href="https://github.com/nodejs/nodejs.org">Node.js website</a> and
+        <a href="https://github.com/rizsotto/Bear">Bear</a>.
+      </p>
+      <ul class="pr-list">
+        <li>
+          <a href="https://github.com/nodejs/node/pull/52280">Implement <code>URL.parse()</code> for safer URL parsing</a>
+          <span class="desc">New static method on the url module, shipped in Node.js core</span>
+        </li>
+        <li>
+          <a href="https://github.com/nodejs/node/pull/62087">Optimize stream internals: replace bind with arrow for onwrite</a>
+          <span class="desc">Performance improvement in one of Node's most heavily used subsystems</span>
+        </li>
+        <li>
+          <a href="https://github.com/nodejs/node/pull/61580">Avoid extra copy for large text binds in SQLite</a>
+          <span class="desc">C++ optimization reducing memory overhead for large string binds</span>
+        </li>
+      </ul>
+      <p class="browse-link">
+        Browse all:
+        <a href="https://github.com/nodejs/node/pulls?q=is%3Apr+author%3Athisalihassan">Node.js core PRs</a> ·
+        <a href="https://github.com/nodejs/nodejs.org/pulls?q=is%3Apr+author%3Athisalihassan">Node.js website PRs</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project-featured">
+        <h3><a href="https://github.com/thisalihassan/promptrail">Promptrail</a></h3>
+        <p>
+          Prompt-level version control for AI code editing. Tracks which AI prompt caused which file changes,
+          with full diffs and selective rollback. Supports Cursor and Claude Code.
+        </p>
+        <div class="tags">
+          <a class="tag" href="https://www.npmjs.com/package/promptrail">npm</a>
+          <a class="tag" href="https://open-vsx.org/extension/thisalihassan/promptrail">VS Code Extension</a>
+          <a class="tag" href="https://github.com/thisalihassan/promptrail">Source</a>
+        </div>
+      </div>
+      <ul class="project-list">
+        <li>
+          <a href="https://github.com/thisalihassan/gpt4-langchain-pdf-chatbot">gpt4-langchain-pdf-chatbot</a>
+          <span class="desc"> — GPT-4 & LangChain chatbot for querying large PDF documents</span>
+        </li>
+        <li>
+          <a href="https://github.com/thisalihassan/nestjs-nextjs-boilerplate">nestjs-nextjs-boilerplate</a>
+          <span class="desc"> — NestJS + Next.js monorepo with Auth, TypeORM, Postgres, Docker</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
